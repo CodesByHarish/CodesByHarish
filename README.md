@@ -2,68 +2,70 @@
 
 # Harish Kumar K G
 
-**Full-Stack & AI Systems Developer** 
+**Full-Stack & AI Systems Developer**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harishkkg)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/CodesByHarish)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:harishkkg22@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/hariskkg22)
+I build voice-controlled developer tools, web apps for public services, and AI tools for satellite imagery.
+
+<a href="https://www.linkedin.com/in/harishkkg"><img src="https://skillicons.dev/icons?i=linkedin" width="34" height="34" alt="LinkedIn" title="LinkedIn"></a>&nbsp;
+<a href="https://github.com/CodesByHarish"><img src="https://skillicons.dev/icons?i=github" width="34" height="34" alt="GitHub" title="GitHub"></a>&nbsp;
+<a href="mailto:harishkkg22@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="34" height="34" alt="Email" title="Email"></a>&nbsp;
+<a href="https://www.instagram.com/hariskkg22"><img src="https://skillicons.dev/icons?i=instagram" width="34" height="34" alt="Instagram" title="Instagram"></a>&nbsp;
 
 </div>
 
----
+## Selected projects
 
-### About Me
-- 🔭Exploring LLM orchestration, voice-driven dev workflows, and geospatial AI.
-- 📫 Reach me at **harishkkg22@gmail.com**.
-
----
-
-### Featured Repositories
-
-| | |
+| Project | What it does |
 | :--- | :--- |
-| **[Jarvis-Voice-Assistant](https://github.com/CodesByHarish/Jarvis-Voice-Assistant)**<br>Autonomous voice-driven software engineering agent using Python, PyQt6, n8n, and Groq LLMs for Git workflows and live telemetry. | **[WayDoc](https://github.com/CodesByHarish/WayDoc)**<br>Civic/government-focused project currently in active development. |
-| **[SatQ-AI](https://github.com/RahulSokkalingam/SatQ-AI)**<br>Agentic geospatial foundation platform (React, FastAPI, PyTorch, Gemini 2.5 Flash, SAM 2, PostGIS) for zero-shot segmentation & GeoJSON export. | **[hack-sprint-sarvam](https://github.com/CodesByHarish/hack-sprint-sarvam)**<br>Hackathon sprint project built with Sarvam AI tooling. |
+| **[Jarvis Voice Assistant](https://github.com/CodesByHarish/Jarvis-Voice-Assistant)** | Lets developers run Git workflows by voice and monitor activity in real time. <br> `Python` `PyQt6` `n8n` `Groq` |
+| **[SatQ-AI](https://github.com/RahulSokkalingam/SatQ-AI)** | Identifies regions in satellite images with zero-shot segmentation and exports their boundaries as GeoJSON. <br> `React` `FastAPI` `PyTorch` `SAM 2` `Gemini 2.5 Flash` `PostGIS` |
+| **[WayDoc](https://github.com/CodesByHarish/WayDoc)** | A guide to navigating government portals and public services. *In development.* |
+| **[Sarvam Hack Sprint](https://github.com/CodesByHarish/hack-sprint-sarvam)** | A hackathon prototype exploring Sarvam AI tools. |
 
----
+## Tech stack
 
-### Tech Stack
+**Languages & web fundamentals**
 
-**Languages**  
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=python" width="42" height="42" alt="Python" title="Python">
+<img src="https://skillicons.dev/icons?i=ts" width="42" height="42" alt="TypeScript" title="TypeScript">
+<img src="https://skillicons.dev/icons?i=js" width="42" height="42" alt="JavaScript" title="JavaScript">
+<img src="https://skillicons.dev/icons?i=java" width="42" height="42" alt="Java" title="Java">
+<img src="https://skillicons.dev/icons?i=c" width="42" height="42" alt="C" title="C">
+<img src="https://skillicons.dev/icons?i=cpp" width="42" height="42" alt="C++" title="C++">
+<img src="https://skillicons.dev/icons?i=html" width="42" height="42" alt="HTML5" title="HTML5">
+<img src="https://skillicons.dev/icons?i=css" width="42" height="42" alt="CSS3" title="CSS3">
+</p>
 
-**Frameworks, AI & Tools**  
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**Frameworks, AI & automation**
 
-**Databases & Cloud**  
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+<p>
+<img src="https://skillicons.dev/icons?i=react" width="42" height="42" alt="React" title="React">
+<img src="https://skillicons.dev/icons?i=nodejs" width="42" height="42" alt="Node.js" title="Node.js">
+<img src="https://skillicons.dev/icons?i=express" width="42" height="42" alt="Express" title="Express">
+<img src="https://skillicons.dev/icons?i=fastapi" width="42" height="42" alt="FastAPI" title="FastAPI">
+<img src="https://skillicons.dev/icons?i=pytorch" width="42" height="42" alt="PyTorch" title="PyTorch">
+<img src="https://skillicons.dev/icons?i=opencv" width="42" height="42" alt="OpenCV" title="OpenCV">
+<img src="https://cdn.simpleicons.org/n8n/EA4B71" width="42" height="42" alt="n8n" title="n8n">
+</p>
 
----
+**SQL, databases, cloud & developer tools**
 
-### GitHub Activity
+<p>
+<img src="https://skillicons.dev/icons?i=postgres" width="42" height="42" alt="PostgreSQL" title="PostgreSQL">
+<img src="https://skillicons.dev/icons?i=mysql" width="42" height="42" alt="MySQL" title="MySQL">
+<img src="https://skillicons.dev/icons?i=mongodb" width="42" height="42" alt="MongoDB" title="MongoDB">
+<img src="https://skillicons.dev/icons?i=firebase" width="42" height="42" alt="Firebase" title="Firebase">
+<img src="https://skillicons.dev/icons?i=aws" width="42" height="42" alt="AWS" title="AWS">
+<img src="https://skillicons.dev/icons?i=git" width="42" height="42" alt="Git" title="Git">
+</p>
 
-<div align="center">
+**Currently exploring** · LLM orchestration, voice-driven development, and geospatial AI.
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=CodesByHarish&theme=dark&hide_border=true)](https://git.io/streak-stats)
+## GitHub activity
 
-</div>
+<p align="center">
+  <a href="https://github.com/CodesByHarish?tab=overview"><img src="https://streak-stats.demolab.com/?user=CodesByHarish&amp;theme=tokyonight&amp;hide_border=true&amp;border_radius=12" width="495" alt="Harish’s GitHub contribution streak"></a>
+</p>
+
+<p align="center"><a href="mailto:harishkkg22@gmail.com">harishkkg22@gmail.com</a> · <a href="https://www.linkedin.com/in/harishkkg">LinkedIn</a></p>
