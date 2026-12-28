@@ -1,10 +1,9 @@
 <div align="center">
 
-# Harish Kumar K G
+<img src="https://capsule-render.vercel.app/api?type=rect&color=000000&height=140&section=header&text=Harish%20Kumar%20K%20G&fontSize=62&fontColor=FFFFFF&fontAlignY=58" width="100%" alt="Harish Kumar K G"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1500&color=FFFFFF&background=000000&center=true&vCenter=true&repeat=true&multiline=false&width=960&height=85&lines=Passionate+Full-Stack+%26+AI+Systems+Developer;Building+Scalable+Production+Systems;Python+%7C+Java+%7C+C%2B%2B+%7C+TypeScript;React+%7C+Node.js+%7C+Express+%7C+FastAPI;PyTorch+%7C+OpenCV+%7C+Generative+AI;PostgreSQL+%7C+MongoDB+%7C+AWS;Exploring+LLM+Orchestration+%26+Geospatial+AI" width="100%" alt="Typing Animation"/>
 
-**Passionate Full-Stack & AI Systems Developer**
-
-Building Scalable Production Systems
+<br><br>
 
 <a href="https://www.linkedin.com/in/harishkkg"><img src="https://skillicons.dev/icons?i=linkedin" width="34" height="34" alt="LinkedIn" title="LinkedIn"></a>&nbsp;
 <a href="https://github.com/CodesByHarish"><img src="https://skillicons.dev/icons?i=github" width="34" height="34" alt="GitHub" title="GitHub"></a>&nbsp;
