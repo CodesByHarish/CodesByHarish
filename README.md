@@ -2,9 +2,9 @@
 
 # Harish Kumar K G
 
-**Full-Stack & AI Systems Developer**
+**Passionate Full-Stack & AI Systems Developer**
 
-I build voice-controlled developer tools, web apps for public services, and AI tools for satellite imagery.
+Building Scalable Production Systems
 
 <a href="https://www.linkedin.com/in/harishkkg"><img src="https://skillicons.dev/icons?i=linkedin" width="34" height="34" alt="LinkedIn" title="LinkedIn"></a>&nbsp;
 <a href="https://github.com/CodesByHarish"><img src="https://skillicons.dev/icons?i=github" width="34" height="34" alt="GitHub" title="GitHub"></a>&nbsp;
@@ -13,7 +13,7 @@ I build voice-controlled developer tools, web apps for public services, and AI t
 
 </div>
 
-## Selected projects
+## Featured Repositories
 
 | Project | What it does |
 | :--- | :--- |
