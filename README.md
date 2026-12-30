@@ -8,7 +8,7 @@
 <a href="https://www.linkedin.com/in/harishkkg"><img src="https://skillicons.dev/icons?i=linkedin" width="34" height="34" alt="LinkedIn" title="LinkedIn"></a>&nbsp;
 <a href="https://github.com/CodesByHarish"><img src="https://skillicons.dev/icons?i=github" width="34" height="34" alt="GitHub" title="GitHub"></a>&nbsp;
 <a href="mailto:harishkkg22@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="34" height="34" alt="Email" title="Email"></a>&nbsp;
-<a href="https://www.instagram.com/hariskkg22"><img src="https://skillicons.dev/icons?i=instagram" width="34" height="34" alt="Instagram" title="Instagram"></a>&nbsp;
+<a href="https://www.instagram.com/harishkkg22"><img src="https://skillicons.dev/icons?i=instagram" width="34" height="34" alt="Instagram" title="Instagram"></a>&nbsp;
 
 </div>
 
