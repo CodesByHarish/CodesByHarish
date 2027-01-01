@@ -18,7 +18,7 @@
 | :--- | :--- |
 | **[Jarvis Voice Assistant](https://github.com/CodesByHarish/Jarvis-Voice-Assistant)** | Lets developers run Git workflows by voice and monitor activity in real time. <br> `Python` `PyQt6` `n8n` `Groq` |
 | **[SatQ-AI](https://github.com/RahulSokkalingam/SatQ-AI)** | Identifies regions in satellite images with zero-shot segmentation and exports their boundaries as GeoJSON. <br> `React` `FastAPI` `PyTorch` `SAM 2` `Gemini 2.5 Flash` `PostGIS` |
-| **[WayDoc](https://github.com/CodesByHarish/WayDoc)** | A guide to navigating government portals and public services. *In development.* |
+| **[WayDoc](https://github.com/CodesByHarish/WayDoc)** | A guide to navigating government portals and public services. |
 | **[Sarvam Hack Sprint](https://github.com/CodesByHarish/hack-sprint-sarvam)** | A hackathon prototype exploring Sarvam AI tools. |
 
 ## Tech stack
